@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  body {
+    @apply bg-light-gray text-dark-gray;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', 'Inter', sans-serif;
+    @apply font-semibold;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-green text-white px-6 py-3 rounded-xl font-semibold 
+           shadow-medium hover:bg-secondary-green transition-all duration-300 
+           active:scale-95;
+  }
+  
+  .btn-secondary {
+    @apply bg-white text-primary-green border-2 border-primary-green 
+           px-6 py-3 rounded-xl font-semibold shadow-soft 
+           hover:bg-light-green transition-all duration-300 active:scale-95;
+  }
+  
+  .btn-danger {
+    @apply bg-error text-white px-6 py-3 rounded-xl font-semibold 
+           shadow-medium hover:bg-red-600 transition-all duration-300 
+           active:scale-95 animate-pulse-slow;
+  }
+  
+  .card {
+    @apply bg-white rounded-2xl p-6 shadow-soft hover:shadow-medium 
+           transition-shadow duration-300;
+  }
+  
+  .input-field {
+    @apply w-full p-4 border-2 border-light-gray rounded-xl 
+           focus:border-primary-green focus:outline-none 
+           transition-all duration-300;
+  }
+  
+  .bottom-nav-item {
+    @apply flex flex-col items-center justify-center py-3 px-4 
+           text-medium-gray hover:text-primary-green transition-colors duration-300;
+  }
+  
+  .bottom-nav-item.active {
+    @apply text-primary-green;
+  }
+}
